@@ -1,0 +1,6 @@
+{
+  "name": "API Management Platform",
+  "description": "Developer-focused platform for creating, documenting, testing, monitoring, and managing APIs with live gateway, analytics, rate limiting, and webhooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
